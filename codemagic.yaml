@@ -23,7 +23,7 @@ workflows:
         XCODE_PROJECT: "ios/App/App.xcodeproj"
         XCODE_SCHEME: "App"
         # App Store Connect → App Information → Apple ID. Replace before building.
-        APP_STORE_APPLE_ID: 0000000000
+        APP_STORE_APPLE_ID: 6847254136
       node: 24
       xcode: latest
     scripts:
