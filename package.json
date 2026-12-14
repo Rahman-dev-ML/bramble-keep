@@ -1,0 +1,42 @@
+{
+  "name": "bramble-keep",
+  "version": "1.0.0",
+  "description": "Bramble Keep: a cozy 3D tower defense game",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p .",
+    "cap:sync": "vite build && cap sync ios",
+    "ios:open": "cap open ios",
+    "store:capture": "node tools/capture-store.mjs",
+    "store:shots": "node tools/store-shots.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@capacitor-community/in-app-review": "^8.0.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2",
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/three": "^0.170.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^25.0.1",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "type": "module",
+  "private": true
+}
